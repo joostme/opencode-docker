@@ -34,7 +34,7 @@ jobs:
 
       - name: Create release PR or publish release
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           version-script: npm run version-packages
           commit-message: "chore: release"
